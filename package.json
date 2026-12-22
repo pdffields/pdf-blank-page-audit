@@ -1,0 +1,22 @@
+{
+  "name": "pdf-blank-page-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to inspect PDF page dictionaries, detect empty or zero-content pages, parse deletion ranges, and estimate orphan-object bloat before deleting PDF pages.",
+  "type": "module",
+  "bin": {
+    "pdf-blank-page-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "delete-pdf-pages",
+    "remove-pdf-pages",
+    "blank-pdf-page",
+    "pdf-audit",
+    "pdf-cleanup",
+    "pdf-revisions"
+  ],
+  "homepage": "https://www.pdffields.com/delete-pdf-pages",
+  "license": "MIT"
+}
