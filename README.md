@@ -17,7 +17,7 @@ node pdf-blank-page-audit/cli.mjs packet.pdf --delete "2, 4, 6" --json
 
 ## Browser-Local Visual PDF Page Deleter & Blank-Scan Auto-Detector (0 KB Uploaded)
 
-Visually delete PDF pages with automatic edge-aware blank-scan detection, 64-bit perceptual duplicate-page detection, and orphan-free single-revision `1 %%EOF` PDF rebuilding inside local browser RAM at [PDFFields Delete PDF Pages](https://www.pdffields.com/delete-pdf-pages).
+Visually delete PDF pages with automatic edge-aware blank-scan detection, 64-bit perceptual duplicate-page detection, and orphan-free single-revision `1 %%EOF` PDF rebuilding inside local browser RAM at [PDFFields Delete PDF Pages](https://www.pdffields.com/remove-blank-pages-from-pdf).
 
 ## License
 
